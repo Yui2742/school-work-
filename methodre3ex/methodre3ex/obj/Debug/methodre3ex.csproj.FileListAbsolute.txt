@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\methodre3ex\methodre3ex\bin\Debug\methodre3ex.exe.config
+C:\Users\User\source\repos\methodre3ex\methodre3ex\bin\Debug\methodre3ex.exe
+C:\Users\User\source\repos\methodre3ex\methodre3ex\bin\Debug\methodre3ex.pdb
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.Form1.resources
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.Properties.Resources.resources
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.csproj.GenerateResource.cache
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.exe
+C:\Users\User\source\repos\methodre3ex\methodre3ex\obj\Debug\methodre3ex.pdb

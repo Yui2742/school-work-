@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\obj\Debug\Methodre6911610045.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\obj\Debug\Methodre6911610045.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\bin\Debug\Methodre6911610045.exe.config
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\bin\Debug\Methodre6911610045.exe
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\bin\Debug\Methodre6911610045.pdb
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\obj\Debug\Methodre6911610045.exe
+C:\Users\User\source\repos\Methodre6911610045\Methodre6911610045\obj\Debug\Methodre6911610045.pdb
