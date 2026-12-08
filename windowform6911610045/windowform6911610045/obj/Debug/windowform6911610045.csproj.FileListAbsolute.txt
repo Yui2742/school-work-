@@ -1,0 +1,12 @@
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\bin\Debug\windowform6911610045.exe.config
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\bin\Debug\windowform6911610045.exe
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\bin\Debug\windowform6911610045.pdb
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.Form1.resources
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.Form2.resources
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.Form3.resources
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.Properties.Resources.resources
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.csproj.GenerateResource.cache
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.exe
+C:\Users\User\source\repos\windowform6911610045\windowform6911610045\obj\Debug\windowform6911610045.pdb
